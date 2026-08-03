@@ -2,9 +2,15 @@
 
 > ⚠️ **Intentionally vulnerable application. For local security training only. Do not deploy this anywhere reachable from the internet.**
 
-A small, deliberately insecure REST API built for practising web application testing — and, more importantly, for practising the fix that comes afterwards.
+A small, deliberately insecure REST API built for practising web application testing — and, more importantly, for practising the fix that comes afterwards. Tho the strengthen applications are available too.
 
 Part of the [`greenEyedGirl`](#the-naming) series.
+
+---
+
+# Legal Information
+
+As mentioned, this is vulnerable application deploying this will cause you to go bankrupt in seconds. So please never use the stoneEyedGirl applications at all. Just have fun, pentest all you want this is a free playground for beginner hackers. But please set the environment up in the local server. **VERY VERY VERY VERY IMPORTANT: DO NOT FORGET TO TURN OFF THE SERVER AFTER YOU ARE DONE. SOME SERVER MAY CONTAIN RCE WHICH COULD LEAD YOU TO COMPROMIMSED PC**
 
 ---
 
@@ -41,20 +47,19 @@ git clone https://github.com/Abiral-Karmacharya/greenEyedGirl.git
 cd greenEyedGirl/heartEyedGirl
 
 npm install
-npm run seed     # creates the database and two test users
 npm start        # http://localhost:3000
 ```
 
 **Bind to localhost only.** The default configuration does this. Do not change it.
 
-### Test accounts
+<!-- ### Test accounts
 
 | Username | Password      | Role  |
 | -------- | ------------- | ----- |
 | `alice`  | `password123` | user  |
 | `admin`  | `admin123`    | admin |
 
-Both are seeded by `npm run seed`. Reset at any time by deleting the database file and re-running it.
+Both are seeded by `npm run seed`. Reset at any time by deleting the database file and re-running it. -->
 
 ## How to use this
 
