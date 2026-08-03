@@ -1,6 +1,7 @@
 const express = require("express");
 const path = require("path");
 const authRoutes = require(`${path.join(__dirname, "routes/route.js")}`);
+require("dotenv").config();
 
 const app = express();
 
