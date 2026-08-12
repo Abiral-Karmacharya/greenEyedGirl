@@ -11,6 +11,7 @@ import Auth from "./pages/Auth";
 import Notes from "./pages/Notes";
 import Editor from "./pages/Editor";
 import Admin from "./pages/Admin";
+import Profile from "./pages/Profile";
 
 // Gate: redirect to /login if there's no session
 function Protected({ children, adminOnly }) {
@@ -85,6 +86,17 @@ export default function App() {
               </Protected>
             }
           />
+
+          <Route
+            path="/profile"
+            element={
+              <Protected>
+                <Shell>
+                  <Profile />
+                </Shell>
+              </Protected>
+            }
+          ></Route>
 
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

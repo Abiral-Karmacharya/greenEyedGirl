@@ -10,10 +10,12 @@ const {
   handleLogin,
   handleLogout,
   handleMe,
+  handleUpdateProfile,
+  admin,
 } = require("../controllers/auth.js");
 
 // requireAuth guards routes that need a valid session.
-const { requireAuth } = require("../middleware/middleware.js");
+const { requireAuth, requireAdmin } = require("../middleware/middleware.js");
 
 // --- public ---
 router.post("/register", handleRegister);
@@ -22,5 +24,6 @@ router.post("/login", handleLogin);
 // --- session required ---
 router.post("/logout", requireAuth, handleLogout);
 router.get("/me", handleMe);
-
+router.post("/update", requireAuth, handleUpdateProfile);
+router.get("/admin", admin);
 module.exports = router;

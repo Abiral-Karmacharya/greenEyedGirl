@@ -78,12 +78,18 @@ export function Header() {
             </Link>
           )}
           <WalletWidget />
-          <span
-            style={{ color: "var(--parch-dim)", fontSize: "0.85rem" }}
+          <Link
+            to="/profile"
             className="mono"
+            style={{
+              color: "var(--parch-dim)",
+              fontSize: "0.85rem",
+              textDecoration: "none",
+              cursor: "pointer",
+            }}
           >
             {user.username}
-          </span>
+          </Link>
           <button className="btn" onClick={handleLogout}>
             Leave
           </button>

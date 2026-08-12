@@ -89,6 +89,12 @@ export const api = {
 
   searchNote: (q) => request(`/note/search?q=${encodeURIComponent(q)}`),
 
+  updateProfile: (data) =>
+    request(`/auth/update`, {
+      method: "POST",
+      body: data,
+    }),
+
   transferCredit: () =>
     request(`/credit`, { method: "POST", body: username, money }),
 
