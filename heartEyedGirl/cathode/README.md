@@ -53,12 +53,12 @@ rather than `app.use("/api", authRoutes)`), uncomment the `rewrite` line in
 
 ### Endpoints this expects
 
-| Endpoint | Status | Request | Response |
-| --- | --- | --- | --- |
-| `POST /login` | ✅ built | `{ username, password }` | `{ success, user: { id, username } }` |
-| `POST /register` | ✅ built | `{ username, password }` | `{ success, userId }` |
-| `POST /calculate` | ⬜ to build | `{ expression }` | `{ result }` |
-| `GET /admin/users` | ⬜ to build | — | `{ users: [{ id, username }] }` |
+| Endpoint          | Status   | Request                  | Response                                 |
+| ----------------- | -------- | ------------------------ | ---------------------------------------- |
+| `POST /login`     | ✅ built | `{ username, password }` | `{ success, user: { id, username } }`    |
+| `POST /register`  | ✅ built | `{ username, password }` | `{ success, userId }`                    |
+| `POST /calculate` | ✅ build | `{ expression }`         | `{ success, expression,  result }`       |
+| `GET /admin/`     | ✅ build | —                        | `{ success, users: [{ id, username }] }` |
 
 The two unbuilt routes will show the API's real error in the interface until they
 exist — nothing is mocked. Adjust the shapes in `client.js` if you return
@@ -78,6 +78,12 @@ deliberate — the evaluation belongs to the API.
 **Admin access is decided in the browser**, from the username held in
 `localStorage` under `cathode.user`. That is a property of this application worth
 paying attention to rather than a detail to fix in passing.
+
+---
+
+## Setting up the .env
+
+**.env**: Just keep the JWT_KEY=**SECRET_CODE** in the .env file.
 
 ---
 

@@ -6,12 +6,10 @@ const handleCalculate = (req, res) => {
   }
 
   try {
-    // ⚠️ VULNERABLE: eval() executes raw JavaScript!
     const result = eval(expression);
 
     return res.status(200).json({
       success: true,
-      expression,
       result,
     });
   } catch (err) {
